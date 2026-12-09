@@ -1,0 +1,66 @@
+@media (min-width: 768px) and (max-width: 1024px) {
+    .bg-vector-6 {
+        top: -27px;
+        left: 468px;
+        width: 311px;
+        height: 311px;
+    }
+    
+    .plays {
+        padding-left: 15px;
+    }
+
+    .plays__head {
+        /*padding-left: 20px;*/
+        padding-top: 10px;
+    }
+
+    .plays__head-1 {
+        padding-bottom: 0;
+    }
+
+    .plays__text {
+        /*padding-left: 20px;*/
+        padding-bottom: 0px;
+    }
+
+    .plays__cards {
+        display: none;
+    }
+
+    .games {
+        padding-left: 15px;
+        gap: 20px;
+        padding-bottom: 20px;
+    }
+
+    .cards {
+        width: 740px;
+        height: 305px;
+    }
+
+    .cards-1 {
+        width: 740px;
+        height: 305px;
+    }
+
+    .card__text-big {
+        padding-top: 9px;
+        padding-left: 27px;
+        justify-content: center;
+    }
+
+    .card__text_1-big {
+        font-size: 30px;
+        padding-bottom: 6px;
+    }
+
+    .card__text_2-big {
+        font-size: 17px;
+        padding-bottom: 19px;
+    }
+
+    .bg-star-10, .bg-star-9, .bg-star-11, .bg-star-12 {
+        display: none;
+    } 
+}
