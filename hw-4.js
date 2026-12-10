@@ -52,6 +52,6 @@ console.log(iterations);
 // Доп задание 2
 const months = ["Январь", "Февраль", "Март", "Апрель", "Май", "Июнь", "Июль", "Август", "Сентябрь", "Октябрь", "Ноябрь", "Декабрь"]
 
-for (let i = 0; i < months.lenght; i++) {
-    console.log(`${months[i]} - ${i++} месяц в году!`);
+for (let i = 0; i < months.length; i++) {
+    console.log(`${months[i]} - ${i + 1} месяц в году!`);
 }
