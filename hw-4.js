@@ -1,4 +1,4 @@
-// Задание 1
+/*// Задание 1
 for (let index = 0; index < 2; index++) {
     console.log ('Привет');
 }
@@ -35,5 +35,23 @@ console.log(num);
 
 for (let a = 6; а <= 31; а += 7) {
     console.log(`Сегодня пятница, ${a}-е число. Необходимо подготовить отчет.`);
+}*/
+
+// Доп задание 1 
+let k = 100;
+let iterations = 0;
+
+while (k >= 0) {
+    k -= 7;
+    iterations++;
 }
 
+console.log(k);
+console.log(iterations);
+
+// Доп задание 2
+const months = ["Январь", "Февраль", "Март", "Апрель", "Май", "Июнь", "Июль", "Август", "Сентябрь", "Октябрь", "Ноябрь", "Декабрь"]
+
+for (let i = 0; i < months.lenght; i++) {
+    console.log(`${months[i]} - ${i++} месяц в году!`);
+}
