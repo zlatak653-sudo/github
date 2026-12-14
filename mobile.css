@@ -94,6 +94,7 @@
     .plays__head {
         font-size: 40px;
         padding-top: 48px;
+        transform: translateX(-25px);
     }
 
     .games {
@@ -108,10 +109,14 @@
         width: 300px;
         background-color: #FFFFFF;
         border-radius: 30px;
-        min-height: 530px;
+        /*min-height: 530px;*/
         height: auto;
         flex-direction: column;
         padding-bottom: 32px; 
+    }
+
+    .card__img-big, .card__img {
+        border-radius: 30px;
     }
 
     .card__text-big {
@@ -143,6 +148,15 @@
 
     .ftr__text {
         font-size: 16px;
+        padding-top: 0;
+    }
+
+    .ftr {
+        height: 100px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
     }
 }
 
@@ -162,6 +176,14 @@
     .bg-vector-6 {
         left: 200px;
     }
+
+    .plays__head {
+        transform: translateX(-50px);
+    }
+
+    .card__btn {
+        width: auto;
+    }    
 }
 
 @media  (min-width: 376px) and (max-width: 426px) {
@@ -171,6 +193,10 @@
 
     .cards, .cards-1 {
         width: 382px;
+    }
+
+    .plays__head {
+        transform: translateX(-73px);
     }
 }
 
@@ -191,5 +217,13 @@
         display: flex;
         flex-direction: column;
         align-items: center;
+    }
+
+    .plays__head {
+        transform: translateX(-73px);
+    }
+
+    .card__btn {
+        width: 328px;
     }
 }

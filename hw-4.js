@@ -1,16 +1,16 @@
-/*// Задание 1
+// Задание 1
 for (let index = 0; index < 2; index++) {
     console.log ('Привет');
 }
 
 // Задание 2
 for (let index = 1; index <= 5; index++) {
-    console.log(1);
+    console.log(index);
 }
 
 // Задание 3
 for (let index = 7; index <= 22; index++) {
-    console.log(7);
+    console.log(index);
 }
 
 // Задание 4
@@ -33,9 +33,9 @@ console.log(num);
      
 //Задание 6
 
-for (let a = 6; а <= 31; а += 7) {
+for (let a = 6; a <= 31; a += 7) {
     console.log(`Сегодня пятница, ${a}-е число. Необходимо подготовить отчет.`);
-}*/
+}
 
 // Доп задание 1 
 let k = 100;
