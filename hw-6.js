@@ -20,19 +20,37 @@ function startQuiz() {
     let score = 0;
 
     for (let i = 0; i < quiz.length; i++) {
+        while (true) {
+            let questionQuiz = `${quiz[i].question}\n${quiz[i].options.join('\n')}`;
+            let userInput = prompt(questionQuiz);
+            if (userInput === null) {
+                alert('Игра прервана');
+                return;
+            }
 
-        if (quiz[i].options) {
-            let questionQuiz = `${quiz[i].question}\n${quiz[i].options.join('\n')}`
-            let userAnswer = Number(prompt(questionQuiz));
-    
-            if (userAnswer === quiz[i].correctAnswer) {
-                score++;
+            let userAnswer = Number(userInput);
+            if (
+                userInput.trim() === '' || 
+                isNaN(userAnswer) ||
+                userAnswer < 1 ||
+                userAnswer > quiz[i].options.length
+            ) {
+                alert(`Некорректный ввод! Введите число от 1 до ${quiz[i].options.length}.`);
+            } else {
+                if (userAnswer === quiz[i].correctAnswer) {
+                    score++;
+                    alert('Верно!');
+                } else {
+                    alert('Неверно!');
+                }
+                break;
             }
         }
     }
 
-    alert(`Вы ответили правильно на ${score} вопроса!`)
+    alert(`Вы ответили правильно на ${score} вопроса!`);
 }
+
 
 // Задание 1
 const numbs = [1, 5, 4, 10, 0, 3];
@@ -54,17 +72,17 @@ const result = arr.join(' ');
 console.log(result);
 
 // Задание 4
-const muchArr = [
-    [1, 1, 1], 
-    [1, 1, 1], 
-    [1, 1, 1],
-];
-for (const row of muchArr) {
-    for (const item of row) {
+const muchArr = [];
 
-    console.log(item);        
+for (let i = 0; i < 3; i++) {
+    const element = [];
+    for (let f = 0; f < 3; f++) {
+        element.push(1);
     }
+    muchArr.push(element)
 }
+
+console.log(muchArr);
 
 // Задание 5 
 const arrPlus = [1, 1, 1];
