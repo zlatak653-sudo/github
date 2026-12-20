@@ -53,7 +53,7 @@ function startQuiz() {
 
 
 // Задание 1
-const numbs = [1, 5, 4, 10, 0, 3];
+/*const numbs = [1, 5, 4, 10, 0, 3];
 
 for (let num of numbs) {
     console.log(num);
@@ -171,4 +171,4 @@ let sumNumber = arrMult.reduce((intermediate, value) => intermediate + value);
 const average = sumNumber / arrMult.length;
 
 console.log('Массив:', arrMult);
-console.log('Среднее арифметическое:', average);
+console.log('Среднее арифметическое:', average);*/
