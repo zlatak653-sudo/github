@@ -211,7 +211,7 @@ console.log(upJs);
 
 // Задание 2
 function arrString(arr, str) { 
-    return arr.fil
+    return arr.fi
 }
 
 const arrAnimal = ['Кошка', 'динозавр', 'канарейка', 'котёнок', 'Слон', 'колибри'];
