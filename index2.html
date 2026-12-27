@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+
+        <!--Задание 1-->
+        <h1 class="header">Главный Заголовок</h1>
+        <button class="btn">Скрыть</button>
+        <script>
+                const headingEl = document.querySelector('.header');
+                const btnEl = document.querySelector('.btn');
+
+            btnEl.addEventListener('click', () => {
+
+                if (headingEl.style.display === 'none') {
+                    headingEl.style.display = 'block';
+                } else {
+                    headingEl.style.display = 'none';
+                }
+            });
+        </script>
+
+        <!--Задание 2-->
+        <p class="desc">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ea ad, sed culpa laudantium autem illum magni sunt natus sit dignissimos?</p>
+        <button class="btnDesc">Изменить цвет</button>
+        <script>
+            const descEl = document.querySelector('.desc'); 
+            const btnDescEl = document.querySelector('.btnDesc');
+
+            btnDescEl.addEventListener('click', () => {
+                descEl.style.color = 'green';
+            });
+        </script>
+
+        <!--Задание 3-->
+        <h1 class="change">Lorem, ipsum dolor.</h1>
+        <button class="btnChange">Поменять текст</button>
+        <script>
+            const changeEl = document.querySelector('.change');
+            const btnChangeEl = document.querySelector('.btnChange');
+
+            btnChangeEl.addEventListener('click', () => {
+                changeEl.textContent = 'Привет, мир!';
+            });
+        </script>
+
+        <!--Задание 4-->
+        <p class="description">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        <p class="description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptates, repellat!</p>
+        <p class="description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur in omnis accusamus corrupti.</p>
+        <p class="description">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        <script>
+            const descriptionEl = document.querySelectorAll('.description');
+
+            descriptionEl.forEach((el) => {
+                el.textContent = 'Измененный текст';
+            });
+        </script>
+
+        <!--Задание 5-->
+        <p class="description1">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        <p class="descript">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptates, repellat!</p>
+        <p class="descript">Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur in omnis accusamus corrupti.</p>
+        <p class="description1">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        <script>
+            const descriptionEll = document.querySelectorAll('.description1');
+
+            descriptionEll.forEach((el) => {
+                el.textContent = 'Новый текст';
+            });
+        </script>
+
+        <!--Задание 6-->
+        <h2 class="headAdd">Lorem, ipsum dolor.</h2>
+        <p class="textAdd">Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequuntur, corrupti.</p>
+        <p class="textAdd">Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequuntur, corrupti.</p>
+        <button class="btnAdd">Добавить элемент</button>
+        <script>
+            const btnAddEl = document.querySelector('.btnAdd');
+
+            btnAddEl.addEventListener('click', () => {
+                const newText = document.createElement('p');
+                newText.textContent = 'Новый абзац';
+                document.body.appendChild(newText);
+            });
+        </script>
+
+        <!--Задание 7-->
+        <p class="description2">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        <p class="descript">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptates, repellat!</p>
+        <p class="descript">Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur in omnis accusamus corrupti.</p>
+        <p class="description2">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        <button class="btnRemove">Удалить элемент</button>
+        <script>
+            const btnRemoveEl = document.querySelector('.btnRemove');
+
+            btnRemoveEl.addEventListener('click', () => {
+                const description2El = document.querySelector('.description2');
+                description2El.remove();          
+            });
+        </script>
+    </header>
+</body>
+</html>
